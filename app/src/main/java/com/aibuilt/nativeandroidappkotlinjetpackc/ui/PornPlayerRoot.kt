@@ -1,6 +1,6 @@
 package com.aibuilt.nativeandroidappkotlinjetpackc.ui
 
-// The build error was not in this file. ui/screens/SearchScreen.kt had two SearchScreen functions and a leftover "=== END FILE ===" marker, which made this call ambiguous. That file is now fixed on disk with one definition. This file has no other changes.
+// NOTE: This file has no syntax errors, and no edit here can fix the error at line 145. "Overload resolution ambiguity" on the SearchScreen(...) call means ui/screens/SearchScreen.kt still declares SearchScreen more than once (and may still have a leftover "=== END FILE ===" marker). That file is not on disk in this workspace, so it could not be checked. The fix is to delete the duplicate SearchScreen function and the marker in ui/screens/SearchScreen.kt, keeping exactly one definition: SearchScreen(vm: SearchViewModel, library: LibraryViewModel, onOpen: (Video) -> Unit).
 
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.consumeWindowInsets
