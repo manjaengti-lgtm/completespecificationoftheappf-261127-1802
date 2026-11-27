@@ -1,6 +1,6 @@
 package com.aibuilt.nativeandroidappkotlinjetpackc.ui
 
-// NOTE: The build error was not in this file. ui/screens/SearchScreen.kt declared SearchScreen twice, with a leftover "=== END FILE ===" marker between them, which made the call at line 145 ambiguous. It also imported a non-existent androidx.compose.material3.Row. That file is now fixed on disk: one SearchScreen(viewModel: SearchViewModel, library: LibraryViewModel, onOpen: (Video) -> Unit) definition, no marker, and only the androidx.compose.foundation.layout.Row import. This file has no other changes.
+// NOTE: This file has no syntax errors. The "Overload resolution ambiguity" at line 145 comes from ui/screens/SearchScreen.kt, which declares SearchScreen twice (with a leftover "=== END FILE ===" marker between the two copies) and also imports a non-existent androidx.compose.material3.Row. Fix it there: keep only one SearchScreen(viewModel: SearchViewModel, library: LibraryViewModel, onOpen: (Video) -> Unit) definition, delete the marker, and use only the androidx.compose.foundation.layout.Row import. That file was not available in this workspace, so it has not been changed yet.
 
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.consumeWindowInsets
